@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:000428&height=240&section=header&text=Amit%20Yadav&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Applied%20AI%20Engineer%20|%20LLM%20Systems%20Builder&descAlignY=55&descAlign=50"/>
 </p>
-
+ 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=650&lines=Applied+AI+Engineer;LLM+Systems+Builder;Machine+Learning+Pipeline+Developer;Automation+Architect;Backend+AI+System+Designer" />
 </p>
