@@ -129,7 +129,7 @@ KPI-driven Power BI dashboards for strategic decision-making.
 ---
 
 ## 🧠 Engineering Philosophy
-
+ 
 - Build systems, not scripts  
 - Design for scalability, not shortcuts  
 - Optimize for measurable impact  
