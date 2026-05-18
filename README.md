@@ -2,72 +2,72 @@
   <img src="https://komarev.com/ghpvc/?username=amityadav10x&label=Profile+Views&color=00F7FF&style=for-the-badge" />
 </p>
 
-<!-- ===================== AI THEMED BANNER ===================== -->
+<!-- ===================== DATA ANALYST THEMED BANNER ===================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:000428&height=240&section=header&text=Amit%20Yadav&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Applied%20AI%20Engineer%20|%20LLM%20Systems%20Builder&descAlignY=55&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:000428&height=240&section=header&text=Amit%20Yadav&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Data%20Analyst%20|%20Analytics%20Engineer%20|%20Data-Driven%20Problem%20Solver&descAlignY=55&descAlign=50"/>
 </p>
  
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=650&lines=Applied+AI+Engineer;LLM+Systems+Builder;Machine+Learning+Pipeline+Developer;Automation+Architect;Backend+AI+System+Designer" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=650&lines=Data+Analyst;Analytics+Engineer;SQL+%26+Power+BI+Specialist;Predictive+Analytics+Developer;Data+Pipeline+%26+Automation+Expert" />
 </p>
 
-<h3 align="center">🧠 Applied AI Engineer | Data Analyst | AI Automation Architect</h3>
+<h3 align="center">📊 Data Analyst | Analytics Engineer | Business Intelligence Specialist</h3>
 
 ---
 
-## 🚧 Currently Building Expertising
+## 🚧 Core Analytics Expertise
 
-- 🧠 Production-ready LLM workflows using **LangChain**
-- 🔗 Retrieval-Augmented Generation (RAG) systems
-- 🤖 AI automation pipelines with **n8n + LLM APIs**
-- 📊 ML pipelines with structured evaluation & tuning
-- 🌐 Backend AI systems using Django & REST APIs
+- 📊 **Advanced Data Analytics** & Business Insight Generation
+- 🗄️ **SQL Query Optimization**, Data Modeling & Schema Design
+- 📈 **Interactive KPI Dashboards** using Power BI & Tableau
+- 🐍 **Python Data Stack** (Pandas, NumPy) for EDA & Data Transformation
+- 🤖 **ETL/ELT Pipelines** & Automated Data Workflows (n8n, APIs)
+
+---
+
+## 🧠 Advanced AI & ML Edge (Continuous Upskilling)
+
+Leveraging next-generation AI technologies to build predictive pipelines and analyze unstructured data:
+
+- 📈 **Machine Learning:** Building, evaluating, and tuning predictive ML models (Scikit-Learn).
+- 🔗 **LLM Orchestration:** Architecting advanced, context-aware workflows using **LangChain** and multi-agent systems via **LangGraph**.
+- 🚀 **Generative AI Frameworks:** Prompt & Context Engineering for state-of-the-art models (**GPT-4**, **Claude 3.5**, and Local LLMs).
+- 🗂️ **Unstructured Data Systems:** Deploying Retrieval-Augmented Generation (RAG) and semantic vector embeddings for intelligent data extraction.
 
 ---
 
 ## 🏢 Professional Experience
 
-### 🔵 Data Analyst (Current Role)
+### 🔵 Data Analyst — Current Role
 
-- Analyzing structured & unstructured datasets for business insights  
-- Building KPI dashboards using Power BI  
-- Writing optimized SQL queries for analytics  
-- Performing EDA & data transformation  
-- Supporting data-driven decision-making  
-
----
-
-### 🤖 AI Automation Engineer — Electric Octopus (Previous Role)
-
-- Architected production-grade automation workflows using n8n  
-- Designed API-based system integrations & backend logic  
-- Integrated AI APIs into business automation systems  
-- Reduced manual operational processes through workflow orchestration  
-- Created detailed system documentation & architecture diagrams  
+- **Insight Generation:** Analyze complex, structured, and unstructured datasets to uncover business trends and hidden growth opportunities.
+- **Business Intelligence:** Design, build, and maintain production-grade KPI dashboards using Power BI to support executive decision-making.
+- **Database Optimization:** Write and optimize complex SQL queries, views, and CTEs for efficient analytics performance.
+- **Data Engineering:** Perform rigorous Exploratory Data Analysis (EDA), data cleaning, and feature transformation pipelines.
+- **Strategic Impact:** Bridge the gap between raw data and business strategy, translating technical findings into actionable insights.
 
 ---
 
-## 🚀 What I Build
+### 🤖 AI Automation & Data Automation Engineer — Electric Octopus (Previous Role)
 
-- 🧠 End-to-end ML pipelines  
-- 🤖 LLM-integrated AI systems  
-- 🔗 AI-powered automation architectures  
-- 📊 Data-driven decision systems  
-- 🌐 Backend AI applications  
+- **ETL Automation:** Architected production-grade data integration and automation workflows using n8n to streamline data movement.
+- **API Integration:** Designed system integrations and backend logic to connect fragmented data sources into centralized repositories.
+- **Process Optimization:** Reduced operational friction by replacing manual reporting and data-entry processes with automated workflow orchestration.
+- **Data Architecture:** Created detailed technical flow diagrams, system documentation, and maintainable pipeline architectures.
 
 ---
 
-## ⚡ AI Tech Stack
+## ⚡ Technical Stack
 
 <p align="center">
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=databricks&logoColor=cyan"/>
+  <img src="https://img.shields.io/badge/Power_BI-000000?style=for-the-badge&logo=powerbi&logoColor=yellow"/>
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=yellow"/>
+  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=orange"/>
-  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OpenAI_API-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django"/>
-  <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n"/>
+  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logoColor=white"/>
 </p>
 
 ---
@@ -76,42 +76,23 @@
 
 | **Category** | **Details** |
 |--------------|-------------|
-| **Core Profile** | Applied AI Engineer, Data Analyst, Automation Architect |
-| **Programming** | Python, SQL, JavaScript |
-| **Machine Learning** | scikit-learn, ML Pipelines, Feature Engineering, Model Evaluation |
-| **LLM & AI Systems** | OpenAI API, Anthropic API, LangChain, RAG, Embeddings, Prompt Engineering |
-| **Automation** | n8n, API Integration, ETL Workflows, Webhooks |
-| **Backend** | Django, REST APIs |
-| **Data & Analytics** | Power BI, Pandas, NumPy, EDA |
-| **Databases** | SQL, BigQuery, Snowflake |
-| **Architecture & Docs** | System Design, Technical Flow Diagrams, Markdown |
-| **Tools** | Git, GitHub, Jira, ClickUp |
-
----
-
-## 🔥 Featured Work
-
-### 🧠 AI-Powered CareerOS
-LLM-integrated workflow system using LangChain + backend orchestration.
-
-### 📈 Predictive ML Pipeline
-Complete ML lifecycle: preprocessing → feature engineering → model evaluation.
-
-### 🤖 n8n Automation Engine
-Production-grade automation system integrating multiple APIs.
-
-### 📊 Business Intelligence Dashboard
-KPI-driven Power BI dashboards for strategic decision-making.
+| **Core Profile** | Data Analyst, Analytics Engineer, BI Specialist, Automation Architect |
+| **Databases & Warehouses** | SQL, BigQuery, Snowflake, PostgreSQL |
+| **Data & Analytics** | Power BI, Tableau, Advanced Excel, Pandas, NumPy, EDA |
+| **Machine Learning** | Scikit-Learn, Predictive Modeling, Feature Engineering, Model Evaluation |
+| **AI Orchestration** | LangChain, LangGraph, Multi-Agent Systems, RAG, Vector Embeddings |
+| **LLMs & GenAI** | OpenAI (GPT), Anthropic (Claude), Prompt & Context Engineering |
+| **Automation & ETL** | n8n, API Integration, ETL Workflows, Webhooks |
+| **Backend & Dev Tools** | Django, REST APIs, Git, GitHub, Jira |
 
 ---
 
 ## 📌 Impact Highlights
 
-- Designed 20+ automation workflows  
-- Built multiple ML pipelines end-to-end  
-- Integrated LLM APIs into real-world systems  
-- Created scalable backend architecture patterns  
-- Delivered KPI dashboards used for decision-making  
+- 📈 **Delivered KPI Dashboards** actively utilized by teams for strategic planning and executive reporting.
+- ⚙️ **Designed 20+ Data Automation Workflows** that accelerated reporting speed and minimized manual entry.
+- 🛠️ **Optimized SQL Scripts & Data Models**, reducing pipeline execution times and improving query performance.
+- 🧠 **Integrated Advanced AI Capabilities** into traditional data flows to seamlessly process unstructured text data.
 
 ---
 
@@ -128,22 +109,21 @@ KPI-driven Power BI dashboards for strategic decision-making.
 
 ---
 
-## 🧠 Engineering Philosophy
- 
-- Build systems, not scripts  
-- Design for scalability, not shortcuts  
-- Optimize for measurable impact  
-- Combine data intelligence with automation  
-- Ship production-ready AI solutions  
+## 🧠 Data Philosophy
+
+- Data without context is just noise; analyze with a business-first mindset.
+- Automate the repetitive tasks so you can focus deeply on the insights.
+- Build clean, scalable data models rather than quick-fix scripts.
+- Data clarity and cross-functional communication drive real business value.
 
 ---
 
 ## 🎯 Career Vision
 
-To design and build scalable AI systems combining:
+To deliver powerful, data-driven clarity to organizations by combining:
 
-**Data Intelligence + LLM Engineering + Automation**  
-→ into real-world production-grade applications.
+**Advanced Data Analytics + Reliable BI Systems + Modern Workflow Automation**  
+→ transforming messy enterprise data into clean, actionable, high-impact business strategies.
 
 ---
 
