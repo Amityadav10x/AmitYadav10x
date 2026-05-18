@@ -72,6 +72,24 @@ Leveraging next-generation AI technologies to build predictive pipelines and ana
 
 ---
 
+## 🚀 Key Data & AI Projects
+
+### 📊 Fuel & Retail Business Intelligence Analysis
+Analyzed ₹49.76bn combined revenue across Reliance (Fuel) and JioMart (Retail). Built dynamic Power BI dashboards using DAX and SQL to track regional performance, category profitability, and capacity utilization, enabling data-driven resource allocation.
+
+### 🚗 AtliQ Motors EV Sales & Infrastructure Analysis
+Developed an interactive Power BI dashboard suite to analyze India's electric vehicle market. Tracked state-wise EV sales, market penetration (Ola, TVS, Ather), and public charging infrastructure efficiency to guide expansion strategies.
+
+### 🏨 Hotel Revenue & Booking Analytics
+Engineered a comprehensive 3-part BI reporting system analyzing ₹1.71bn in revenue. Visualized booking trends, cancellation rates (24.8%), room-type profitability, and customer demographics to optimize hotel operations and marketing.
+
+### 🤖 Intelligent Data Extraction & CareerOS Pipeline
+Built an LLM-integrated workflow system using LangChain, LangGraph, and backend orchestration to parse, structure, and analyze unstructured textual data at scale.
+
+### ⚙️ Production-Grade Automation & ETL Engine
+Designed an enterprise-level automation system integrating multiple third-party APIs via n8n to aggregate, transform, and load data seamlessly.
+
+---
 ## 🛠️ Tools & Technologies
 
 | **Category** | **Details** |
