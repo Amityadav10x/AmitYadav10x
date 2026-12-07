@@ -46,7 +46,7 @@ Which product lines lead on invoice value? I used MySQL to explore sales by bran
 
 ### 🏥 [Healthcare · Provider reporting](https://github.com/Amityadav10x/Power-BI-Projects/tree/main/Healthcare_Provider_Data_Analysis)
 
-How do billing and patient activity vary across departments? I connected **eight source tables** and built DAX measures for distinct patients, billing per visit and length of stay. [View the model](https://github.com/Amityadav10x/Power-BI-Projects/blob/main/Healthcare_Provider_Data_Analysis/Relationships%20Among%20Data%20Tables.png)
+How do billing and patient activity vary across departments? I connected **eight source tables** and built DAX measures for distinct patients, billing per patient and length of stay. [View the model](https://github.com/Amityadav10x/Power-BI-Projects/blob/main/Healthcare_Provider_Data_Analysis/Relationships%20Among%20Data%20Tables.png)
 
 ### 🏦 [Bank lending · Loan performance](https://github.com/Amityadav10x/Power-BI-Projects/tree/main/Bank%20Report%20Analysis)
 
