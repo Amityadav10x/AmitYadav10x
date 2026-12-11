@@ -33,7 +33,7 @@ I’m Amit, a Data Analyst working in manufacturing analytics and reporting auto
 - Combine website, Google Analytics 4 and Google Ads data to track traffic sources, campaigns and conversions.
 
 ### Data Automation Engineer · Electric Octopus
-*May 2025 – October 2025 · Remote, UK-based team*
+*September 2024 – October 2025 · Remote, UK-based team*
 
 - Built n8n workflows connecting APIs and databases for recurring reports. This reduced manual reporting work by **about 40%** and saved **over 10 hours per week**.
 - Designed workflows for two internal applications and documented data flows and system interactions with process and sequence diagrams.
